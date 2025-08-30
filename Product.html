@@ -1,0 +1,878 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="	https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="	https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Clicker+Script&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.2/css/all.min.css"
+        integrity="sha512-HK5fgLBL+xu6dm/Ii3z4xhlSUyZgTT9tuc/hSrtw6uzJOvgRr2a9jyxxT1ely+B+xFAmJKVSTbpM/CuL7qxO8w=="
+        crossorigin="anonymous" />
+    <link rel="stylesheet" href="css/style.css">
+    <title>Login</title>
+    <style>
+        /* navbar start  */
+        .navbar {
+            /* position: static; */
+            background-color: white;
+        }
+
+        .navbar .navbar-brand {
+            padding-left: 30px;
+        }
+
+        .navbar-nav .nav-item {
+            font-size: 18px;
+            font-weight: 470;
+            padding: 10px 10px;
+        }
+
+        .navbar-nav .nav-item .nav-link {
+            color: black;
+            font-weight: 550;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+        }
+
+        .navbar-nav .nav-item .nav-link i {
+            font-size: 27px;
+        }
+
+        .navbar-nav .nav-item .nav-link:hover {
+            color: #75C325;
+            transition: 0.5s;
+        }
+
+        .navbar-nav .nav-item .dropdown-item {
+            background-color: white;
+            color: black;
+            font-weight: 460;
+        }
+
+        .navbar-nav .nav-item .dropdown-item:hover {
+            color: #FF2020;
+            transition: 0.3s;
+
+        }
+
+        .navbar-nav .dropdown-menu {
+            border-top: 3px solid #FF2020;
+        }
+
+        /* all  collection */
+
+        .Account {
+            background-color: #75C325;
+            text-align: center;
+            color: white;
+        }
+
+        .Account h1 {
+            font-size: 49px;
+        }
+
+        .Account a {
+            text-decoration: none;
+            color: white;
+        }
+
+        .Account a:hover {
+            color: black;
+            transition: 0.3s;
+        }
+
+
+
+        .product .inn input[type="number"] {
+            -webkit-appearance: textfield;
+            -moz-appearance: textfield;
+            appearance: textfield;
+        }
+
+        .product .inn input[type=number]::-webkit-inner-spin-button,
+        .product .inn input[type=number]::-webkit-outer-spin-button {
+            -webkit-appearance: none;
+        }
+
+        .product .number-input {
+            border: 1px solid #ddd;
+            display: inline-flex;
+        }
+
+        .product .number-input,
+        .product .number-input * {
+            box-sizing: border-box;
+        }
+
+        .product .number-input button {
+            outline: none;
+            /* -webkit-appearance: none; */
+            background-color: transparent;
+            border: none;
+            align-items: center;
+            justify-content: center;
+            width: 2rem;
+            height: 2rem;
+            cursor: pointer;
+            margin: 0;
+            position: relative;
+        }
+
+        .product .number-input button:after {
+            display: inline-block;
+            position: absolute;
+            font-family: "Font Awesome 5 Free";
+            font-weight: 900;
+            content: '\f077';
+            transform: translate(-50%, -50%) rotate(180deg);
+        }
+
+        .product .number-input button.plus:after {
+            transform: translate(-50%, -50%) rotate(0deg);
+        }
+
+        .product.product .number-input input[type=number] {
+            font-family: sans-serif;
+            max-width: 5rem;
+            padding: .5rem;
+            border: solid #ddd;
+            border-width: 0 1px;
+            font-size: 1rem;
+            height: 2rem;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        .product .head-text h1 {
+            color: black;
+            font-weight: bold;
+            font-size: 39px;
+        }
+
+        .product .head-p {
+            text-align: justify;
+        }
+
+        .product .head-price h5 {
+            color: #75C325;
+            font-weight: bold;
+            font-size: 25px;
+        }
+
+        .product .head-type {
+            display: flex;
+        }
+
+        .product .head-type h6 {
+            padding-left: 40px;
+            padding-top: 4px;
+            font-size: 17px;
+            font-weight: 200px;
+        }
+
+        .product .head-btn {
+            display: flex;
+            column-gap: 20px;
+        }
+
+        .product .head-btn button {
+            background-color: #75C325;
+            color: white;
+            border-radius: 50px;
+            border: none;
+            padding: 10px 30px;
+            transition: 0.4s ease-out;
+        }
+
+        .product .head-btn button:hover {
+            background-color: #ff6600;
+        }
+
+        .product .head-btn-1 button {
+            background-color: #75C325;
+            color: white;
+            border-radius: 50px;
+            border: none;
+            padding: 10px 112px;
+            transition: 0.4s ease-out;
+        }
+
+        .product .head-btn-1 button:hover {
+            background-color: #ff6600;
+        }
+
+        .product .head-p-i p {
+            font-size: 20px;
+        }
+
+        .product .head-a a {
+            color: black;
+            font-weight: bold;
+            transition: 0.4s ease-out;
+        }
+
+        .product .head-a a:hover {
+            color: #75C325;
+        }
+
+        .Description .dep-1 a {
+            padding: 10px 20px;
+            background-color: #ff6600;
+            color: white;
+            border-radius: 10px;
+            text-decoration: none;
+        }
+        .Description .des-p{
+            border: 1px solid rgba(128, 128, 128, 0.327);
+            border-radius: 10px;
+            padding: 20px 40px;
+        }
+        .Description .des-p p{
+            text-align: justify;
+            line-height: 30px;
+        }
+        .Description .des-p h6{
+            color: black;
+            font-weight: bold;
+        }
+        .Description .des-text{
+            padding-top: 7px;
+        }
+        .des-comment .des-review {
+            text-align: end;
+        }
+        .des-comment .des-review a{
+            padding: 10px 20px;
+            color: white;
+            text-decoration: none;
+            background-color: #75C325;
+            transition: 0.3s ease-out;
+            border-radius: 50px;
+        }
+        .des-comment .des-review a:hover{
+            background-color: #ff6600;
+        }
+        .des-comment .des-dev{
+            padding: 10px 40px;
+            border: 1px solid rgba(128, 128, 128, 0.305);
+            border-radius: 10px;
+        }
+        .you-like .mean-dev{
+            border: 1px solid rgba(128, 128, 128, 0.313);
+             text-align: center;
+             border-radius: 10px;
+             padding: 20px 10px;
+
+        }
+        .you-like .mean-dev img{
+            width: 200px;
+            transition: 0.4s ease-out;
+        }
+        .you-like .mean-dev img:hover{
+            transform: scale(1.1);
+        }
+        .you-like .mean-dev a{
+            text-decoration: none;
+            color: black;
+            font-weight: bold;
+            transition: 0.4s ease-out;
+        }
+        .you-like .mean-dev a:hover{
+            color: #75C325;
+        }
+        .you-like .mean-dev h5{
+            color: #75C325;
+            font-weight: bold;
+        }
+        .you-like .mean-dev .like-a a{
+            background-color: #75C325;
+            border: none;
+            padding: 10px 15px;
+            color: white;
+            border-radius: 50px;
+            transition: 0.4s ease-out;
+        }
+        .you-like .mean-dev .like-a a:hover{
+            background-color: #ff6600;
+        }
+        .footer{
+    background: rgba(0, 0, 0, 0.06)url(assets/footer.webp);
+    background-size: cover;
+    background-blend-mode: darken;
+    width: 100%;
+  }
+  .footer.footer-top {
+    padding: 60px 0 30px 0;
+    background: #fff;
+  }
+  
+  .footer.footer-top .footer-contact {
+    margin-bottom: 30px;
+  }
+
+  .footer .footer-top .footer-contact p {
+    font-size: 19px;
+    line-height: 24px;
+    color: white;
+  }
+  
+  .footer .footer-top h4 {
+    font-size: 21px;
+    font-weight: bold;
+    color: white;
+    position: relative;
+    padding-bottom: 12px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-style: italic;
+  }
+  
+  .footer .footer-top .footer-links {
+    margin-bottom: 30px;
+  }
+  
+  .footer .footer-top .footer-links ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .footer .footer-top .footer-links ul i {
+    padding-right: 2px;
+    color: #fff;
+    font-size: 22px;
+    line-height: 1;
+  }
+  
+  .footer .footer-top .footer-links ul li {
+    padding: 10px 0;
+    display: flex;
+    align-items: center;
+  }
+  
+  .footer .footer-top .footer-links ul li:first-child {
+    padding-top: 0;
+  }
+  .footer .footer-top .footer-links ul a {
+    color: white;
+    transition: 0.3s;
+    display: inline-block;
+    line-height: 1;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 400;
+  }
+  
+  .footer .footer-top .footer-links ul a:hover {
+    text-decoration: none;
+    color: #89c74a;
+  }
+  .footer-bottom {
+    border-top: 1px solid #ccc;
+    color: white;
+  }
+  .footer-bottom .copyright {
+    float: left;
+    font-size: 23px;
+  }
+  
+  .footer-bottom .credits {
+    float: right;
+    font-size: 23px;
+  }
+    </style>
+</head>
+
+<body>
+    <!-- start Navbar  -->
+    <header>
+        <nav class="navbar navbar-expand-lg">
+            <div class="container-fluid ">
+                <a class="navbar-brand" href="#"><img src="Product img/logo.webp" alt="" class="img-fluid"></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse  " id="navbarNavDropdown">
+                    <ul class="navbar-nav m-auto">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="">About Us</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="">Blog</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="">Deal of the Day</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="">FAQ</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="blog.html">Contact</a>
+                        </li>
+                        <div style="display: flex;" class="">
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="#"><i class='bx bx-user'></i></a>
+                            </li>
+                            <li class="nav-item ">
+                                <a class="nav-link active" aria-current="page" href="#"><i
+                                        class='bx bx-cart-alt'></i></a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="#"><i class='bx bx-heart'></i></a>
+                            </li>
+                        </div>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <!-- end Navbar  -->
+    <!-- Blog start  -->
+    <section class="Account">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 col-md-12 col-sm-12 col-12 py-4">
+                    <h1>Product</h1>
+                    <h6><a href="#">Home</a> / Product</h6>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="product py-5 ">
+        <div class="container">
+            <div class="row gy-3">
+                <div class="col-lg-6 col-md-6 col-sm-12 col-12">
+                    <div class="page panel">
+                        <div class="gallery">
+                            <div id="photo-viewer"></div>
+                            <div id="thumbnails">
+                                <a href="products/Beetroot1_big.jpg" class="thumb active" title="Pierre Cardin"><img
+                                        src="products/Beetroot1_small.jpg" alt="Mens Polo Shirt" /></a>
+                                <a href="products/Beetroot2_big.jpg" class="thumb" title="Pierre Cardin"><img src="products/Beetroot2_small.jpg"
+                                        alt="Mens Polo Shirt" /></a>
+                                <a href="products/Beetroot3_big.jpg" class="thumb" title="Pierre Cardin"><img src="products/Beetroot3_small.jpg"
+                                        alt="Mens Polo Shirt" /></a>
+                                <a href="products/Beetroot1_big.jpg" class="thumb" title="Pierre Cardin"><img src="products/Beetroot1_small.jpg"
+                                        alt="Mens Polo Shirt" /></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-md-6 col-sm-12 col-12">
+                    <div>
+                        <div class="head-text">
+                            <h1>Beetroot</h1>
+                        </div>
+                        <div>
+                            <i class='bx bxs-star' style='color:#ffae00'></i>
+                            <i class='bx bxs-star' style='color:#ffae00'></i>
+                            <i class='bx bxs-star' style='color:#ffae00'></i>
+                            <i class='bx bxs-star' style='color:#ffae00'></i>
+                            <i class='bx bxs-star-half' style='color:#ffae00'></i>
+                        </div><br>
+                        <div class="head-p">
+                            <p>Tortor at auctor urna nunc id cursus metus aliquam. Odio tempor orci dapibus ultrices.
+                                Tortor condimentum lacinia quis vel eros donec ac odio. Velit euismod in pellentesque
+                                massa placerat duis ultricies lacus.</p>
+                        </div>
+                        <div class="head-price">
+                            <h5>$1.24</h5>
+                        </div><br>
+                        <div class="head-type">
+                            <h5>Type</h5>
+                            <h6>Vegetable</h6>
+                        </div><br>
+                        <div style="display: flex; ">
+                            <h5>Size</h5>
+                            <div style="padding-left: 46px; padding-top: 5px;">
+                                <input type="checkbox" id="template">
+                                <label for="template">
+                                    1 kg
+                                </label>
+                                <input type="checkbox" id="template-1">
+                                <label for="template-1">
+                                    2 kg
+                                </label>
+                                <input type="checkbox" id="template-2">
+                                <label for="template-2">
+                                    3 kg
+                                </label>
+                                <input type="checkbox" id="templat-3">
+                                <label for="templat-3">
+                                    1/2 kg
+                                </label>
+                            </div>
+                        </div>
+                        <br>
+                        <div style="display: flex; ">
+                            <h5>Container</h5>
+                            <div style="padding-left: 46px; padding-top: 5px; ">
+                                <input type="checkbox" id="template-5">
+                                <label for="template-5">
+                                    Bundal
+                                </label>
+                                <input type="checkbox" id="template-6">
+                                <label for="template-6">
+                                    Wrapped
+                                </label>
+                                <input type="checkbox" id="template-7">
+                                <label for="template-7">
+                                    Bag
+                                </label>
+                                <input type="checkbox" id="templat-8">
+                                <label for="templat-8">
+                                    Box
+                                </label>
+                            </div>
+                        </div>
+                        <br>
+                        <div class="inn" style="display: flex; ">
+                            <h5>Quantity</h5>
+                            <div style="padding-left: 40px;">
+                                <div class="number-input">
+                                    <button onclick="this.parentNode.querySelector('input[type=number]').stepDown()"
+                                        class="minus"></button>
+                                    <input class="quantity" min="0" name="quantity" value="1" type="number" width="10%">
+                                    <button onclick="this.parentNode.querySelector('input[type=number]').stepUp()"
+                                        class="plus"></button>
+                                </div>
+                            </div>
+                        </div>
+                        <br>
+                        <div class="head-type">
+                            <h5>Availability</h5>
+                            <h6>
+                                1 In stock</h6>
+                        </div>
+                        <br>
+                        <div class="head-type">
+                            <h5>Sub total</h5>
+                            <h6>
+
+                                $1.24</h6>
+                        </div><br>
+                        <div class="head-btn">
+                            <button type="submit">Add To Cart</button>
+                            <button type="submit">Add To Wishlist</button>
+                        </div><br>
+                        <div class="head-btn-1">
+                            <button type="submit">Add To Wishlist</button>
+                        </div><br>
+                        <div class="head-p-i">
+
+                            <p> <i class='bx bxs-truck'></i>Estimated deliver 5-7 days</p>
+                        </div>
+                        <div class="head-a">
+                            <h4><a href="#">Let us know abour your query!</a></h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="Description py-5">
+        <div class="container">
+            <div class="row">
+                <div class="dep-1">
+                    <a href="#">Description</a>
+                </div>
+                <div class="des-text col-lg-12 col-md-12 col-sm-12 col-12">
+                    <div class="des-p">
+                        <div>
+                            <p>People start migrating from conventional to organic products because of their health
+                                benefits. Comparing chemically treated food versus organic food reveals that the latter
+                                is more nutrient-dense. The distinction between natural and organic food is well
+                                discernible. A path of goodness extends from healthy soil to healthy humans in the end.
+                            </p>
+                        </div>
+                        <div>
+                            <h6>Overview :</h6>
+                        </div>
+                        <div>
+                            <p>
+                                Organic farming helps avoid the use of chemical additives or genetically engineered
+                                ingredients. It must be fresh, and flavorful with the myriad of vitamins and minerals
+                                that only come from whole foods that have been harvested and consumed at their prime.
+                                Organic food products provide a multitude of benefits.
+                            </p>
+                        </div>
+                        <div>
+                            <h6>Health Benefits :</h6>
+                        </div>
+                        <div>
+                            <p>
+                                Organic products may include higher concentrations of certain antioxidants and
+                                flavonoids with antioxidant capabilities. A naturally occurring toxic substance called
+                                cadmium is absorbed by plants and can be found in higher quantities in fruits and
+                                vegetables.Omega-3 fatty acids, a form of healthy unsaturated fat, are present in
+                                organic dairy products, meats, and eggs in amounts up to 50% higher than in conventional
+                                products.
+                            </p>
+                        </div>
+                        <div>
+                            <h6>Environment :</h6>
+                        </div>
+                        <div>
+                            <p>
+                                Sustainable agricultural practices like organic farming aid in mitigating the effects of global warming. Organic farming helps to retain the soil's capacity for reproduction and regeneration, proper plant nutrition, and solid soil management results in the production of nutrient-rich and disease-resistant food. By diversifying their crop portfolio, employing physical weed control, animal and green manure, and crop rotation organic farmers seek to mitigate ecological damage. Organic farming has the ability to sluggish carbon dioxide emissions and slow down the effects of climate change.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="des-comment py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-1 col-md-1 col-sm-12 col-12"></div>
+                <div class="col-lg-10 col-md-10 col-sm-12 col-12">
+                    <div class="des-dev">
+                        <div>
+                            <h3>Customer Reviews</h3>
+                        </div>
+                        <div>
+                            <i class='bx bxs-star' style='color:#ffe700'  ></i>
+                            <i class='bx bxs-star' style='color:#ffe700'  ></i>
+                            <i class='bx bxs-star' style='color:#ffe700'  ></i>
+                            <i class='bx bxs-star' style='color:#ffe700'  ></i>
+                            <i class='bx bxs-star' style='color:#ffe700'  ></i>
+                        </div>
+                        <div>
+                            <p>Based on 1 review</p>
+                        </div>
+                        <div class="des-review">
+                            <a href="#">Write a review</a>
+                        </div><hr>
+                        <div>
+                            <i class='bx bxs-star' style='color:#ffe700'  ></i>
+                            <i class='bx bxs-star' style='color:#ffe700'  ></i>
+                            <i class='bx bxs-star' style='color:#ffe700'  ></i>
+                            <i class='bx bxs-star' style='color:#ffe700'  ></i>
+                            <i class='bx bxs-star' style='color:#ffe700'  ></i>
+                        </div>
+                        <div>
+                            <h4>Eiusmod tempor incididunt</h4>
+                        </div>
+                        <div>
+                            <p> <strong>James Carter </strong> on <strong> Mar 27, 2020</strong></p>
+                        </div>
+                        <div>
+                            <p>Iaculis nunc sed augue lacus viverra vitae congue eu. Pellentesque sit amet porttitor eget dolor morbi non arcu.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-1 col-md-1 col-sm-12 col-12"></div>
+            </div>
+        </div>
+    </section>
+    <section class="you-like py-5">
+        <div class="container">
+            <div class="row">
+                <div>
+                    <h3>You may also like</h3>
+                </div>
+                <div class="col-lg-3 col-md-3 col-sm-12 col-12 py-4">
+                    <div class="mean-dev" >
+                        <div style="overflow: hidden;" >
+                           <a href="#"> <img src="Product img/product-1.webp" alt="" class="img-fluid"></a>
+                        </div>
+                        <div>
+                            <h6><a href="#">Coco Cookies</a></h6>
+                        </div>
+                        <div>
+                            <i class='bx bxs-star' style='color:#ffe700'  ></i>
+                            <i class='bx bxs-star' style='color:#ffe700'  ></i>
+                            <i class='bx bxs-star' style='color:#ffe700'  ></i>
+                            <i class='bx bxs-star' style='color:#ffe700'  ></i>
+                            <i class='bx bxs-star' style='color:#ffe700'  ></i>
+                        </div><br>
+                        <div>
+                            <h5>$2.54</h5>
+                        </div><br>
+                        <div class="like-a">
+                           <a href="#">Add To Cart</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-3 col-sm-12 col-12 py-4">
+                    <div class="mean-dev" >
+                        <div style="overflow: hidden;" >
+                           <a href="#"> <img src="Product img/product-10.jpg" alt="" class="img-fluid"></a>
+                        </div>
+                        <div>
+                            <h6><a href="#">Coriander</a></h6>
+                        </div>
+                        <div>
+                            <i class='bx bxs-star' style='color:#ffe700'  ></i>
+                            <i class='bx bxs-star' style='color:#ffe700'  ></i>
+                            <i class='bx bxs-star' style='color:#ffe700'  ></i>
+                            <i class='bx bxs-star' style='color:#ffe700'  ></i>
+                            <i class='bx bxs-star' style='color:#ffe700'  ></i>
+                        </div><br>
+                        <div>
+                            <h5>$2.54</h5>
+                        </div><br>
+                        <div class="like-a">
+                           <a href="#">Add To Cart</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-3 col-sm-12 col-12 py-4">
+                    <div class="mean-dev" >
+                        <div style="overflow: hidden;" >
+                           <a href="#"> <img src="Product img/product-11.jpg" alt="" class="img-fluid"></a>
+                        </div>
+                        <div>
+                            <h6><a href="#">Cucumber</a></h6>
+                        </div>
+                        <div>
+                            <i class='bx bxs-star' style='color:#ffe700'  ></i>
+                            <i class='bx bxs-star' style='color:#ffe700'  ></i>
+                            <i class='bx bxs-star' style='color:#ffe700'  ></i>
+                            <i class='bx bxs-star' style='color:#ffe700'  ></i>
+                            <i class='bx bxs-star' style='color:#ffe700'  ></i>
+                        </div><br>
+                        <div>
+                            <h5>$2.54</h5>
+                        </div><br>
+                        <div class="like-a">
+                           <a href="#">Add To Cart</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-3 col-sm-12 col-12 py-4">
+                    <div class="mean-dev" >
+                        <div style="overflow: hidden;" >
+                           <a href="#"> <img src="Product img/product-12.jpg" alt="" class="img-fluid"></a>
+                        </div>
+                        <div>
+                            <h6><a href="#">Nuts Cookies</a></h6>
+                        </div>
+                        <div>
+                            <i class='bx bxs-star' style='color:#ffe700'  ></i>
+                            <i class='bx bxs-star' style='color:#ffe700'  ></i>
+                            <i class='bx bxs-star' style='color:#ffe700'  ></i>
+                            <i class='bx bxs-star' style='color:#ffe700'  ></i>
+                            <i class='bx bxs-star' style='color:#ffe700'  ></i>
+                        </div><br>
+                        <div>
+                            <h5>$2.54</h5>
+                        </div><br>
+                        <div class="like-a">
+                           <a href="#">Add To Cart</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- blog end  -->
+    <!-- footer start  -->
+    <br><br>
+    <section class="footer py-5">
+        <div class="footer-top pt-5 mt-5">
+            <div class="container">
+                <div class="row gy-3">
+
+                    <div class="col-lg-3 col-md-6 footer-contact">
+                        <img src="assets/logo.webp" class="img-fluid mt-3">
+                        <p class="mt-4">
+                            No: 58 A, East Madison<br>
+                            Street, Baltimore, MD,<br>
+                            USA 4508<br><br>
+                            <strong>Phone:</strong> 423-845-6570<br>
+                            <strong>Email:</strong> random@email.com<br>
+                        </p>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6 footer-links">
+                        <h4>Help</h4>
+                        <ul>
+                            <li><i class="bx bx-chevron-right"></i> <a href="#">Search</a></li>
+                            <li><i class="bx bx-chevron-right"></i> <a href="#">Help</a></li>
+                            <li><i class="bx bx-chevron-right"></i> <a href="#">Information</a></li>
+                            <li><i class="bx bx-chevron-right"></i> <a href="#">Shipping info</a></li>
+                            <li><i class="bx bx-chevron-right"></i> <a href="#">Privacy policy</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6 footer-links">
+                        <h4>Support</h4>
+                        <ul>
+                            <li><i class="bx bx-chevron-right"></i> <a href="#">Contact</a></li>
+                            <li><i class="bx bx-chevron-right"></i> <a href="#">About Us</a></li>
+                            <li><i class="bx bx-chevron-right"></i> <a href="#">Carrers</a></li>
+                            <li><i class="bx bx-chevron-right"></i> <a href="#">Refund $ Return</a></li>
+                            <li><i class="bx bx-chevron-right"></i> <a href="#">Deliveries</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6 footer-links">
+                        <h4>Information</h4>
+                        <ul>
+                            <li><i class="bx bx-chevron-right"></i> <a href="#">Search Terms</a></li>
+                            <li><i class="bx bx-chevron-right"></i> <a href="#">Advance Search</a></li>
+                            <li><i class="bx bx-chevron-right"></i> <a href="#">Help $ FAQs</a></li>
+                            <li><i class="bx bx-chevron-right"></i> <a href="#">Store Help</a></li>
+                            <li><i class="bx bx-chevron-right"></i> <a href="#">Orders $ Returns</a></li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+        <div class="container footer-bottom clearfix">
+            <div class="copyright mt-5">
+                &copy; Copyright <strong><span> Groca</span></strong>. All Rights Reserved
+            </div>
+            <div class="credits mt-5">
+                <!-- All the links in the footer should remain intact. -->
+                <!-- You can delete the links only if you purchased the pro version. -->
+                <!-- Licensing information: https://bootstrapmade.com/license/ -->
+                <!-- Purchase the pro version with working PHP/AJAX contact form: https://bootstrapmade.com/arsha-free-bootstrap-html-template-corporate/ -->
+                Designed by <a href="https://bootstrapmade.com/">AHMAD USMAN</a>
+            </div>
+        </div>
+
+    </section>
+    <!-- footer end  -->
+
+
+
+
+
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="js/viewer.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+        integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js"
+        integrity="sha384-0pUGZvbkm6XF6gxjEnlmuGrJXVbNuzT9qBBavbLwCsOGabYfZo0T0to5eqruptLy"
+        crossorigin="anonymous"></script>
+    <script src="https://unpkg.com/boxicons@2.1.4/dist/boxicons.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+</body>
+
+</html>

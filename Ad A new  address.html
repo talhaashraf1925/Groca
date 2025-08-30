@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="	https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="	https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Clicker+Script&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Login</title>
+    <style>
+        /* navbar start  */
+        .navbar {
+            /* position: static; */
+            background-color: white;
+        }
+
+        .navbar .navbar-brand {
+            padding-left: 30px;
+        }
+
+        .navbar-nav .nav-item {
+            font-size: 18px;
+            font-weight: 470;
+            padding: 10px 10px;
+        }
+
+        .navbar-nav .nav-item .nav-link {
+            color: black;
+            font-weight: 550;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+        }
+
+        .navbar-nav .nav-item .nav-link i {
+            font-size: 27px;
+        }
+
+        .navbar-nav .nav-item .nav-link:hover {
+            color: #75C325;
+            transition: 0.5s;
+        }
+
+        .navbar-nav .nav-item .dropdown-item {
+            background-color: white;
+            color: black;
+            font-weight: 460;
+        }
+
+        .navbar-nav .nav-item .dropdown-item:hover {
+            color: #FF2020;
+            transition: 0.3s;
+
+        }
+
+        .navbar-nav .dropdown-menu {
+            border-top: 3px solid #FF2020;
+        }
+
+        /* all  collection */
+
+        .Account {
+            background-color: #75C325;
+            text-align: center;
+            color: white;
+        }
+
+        .Account h1 {
+            font-size: 49px;
+        }
+
+        .Account a {
+            text-decoration: none;
+            color: white;
+        }
+
+        .Account a:hover {
+            color: black;
+            transition: 0.3s;
+        }
+
+        .addresses .addresses-text {
+            background-color: #f9f9f9;
+            padding: 15px 15px;
+            text-align: center;
+        }
+
+        .addresses .addresses-text h1 {
+            font-size: 48px;
+        }
+
+        .addresses .addresses-text a {
+            font-size: 22px;
+            color: #75C325;
+            transition: 0.3s ease-out;
+        }
+
+        .addresses .addresses-text a:hover {
+            color: #ff8c00;
+        }
+
+        .addresses .addresses-text .add-a a {
+            background-color: #75C325;
+            padding: 13px 24px;
+            color: white;
+            border-radius: 50px;
+            text-decoration: none;
+            font-size: 17px;
+            transition: 0.3s ease-out;
+        }
+
+        .addresses .addresses-text .add-a a:hover {
+            background-color: #ff8c00;
+        }
+
+        .addresses .add-new {
+            background-color: #f9f9f9;
+        }
+
+        .addresses .add-new h2 {
+            padding-left: 20px;
+        }
+
+        .addresses .add-new .inp-1 {
+            display: flex;
+            column-gap: 10px;
+            padding: 15px 15px;
+        }
+
+        .addresses .add-new .inp-1 input {
+            width: 100%;
+        }
+
+        .addresses .add-new .inp-2 {
+            padding: 15px 15px;
+        }
+
+        .addresses .add-new .inp-2 select {
+            width: 100%;
+        }
+
+        .addresses .add-new .inp-2 input {
+            width: 100%;
+        }
+        .addresses .address-defalut-checkbox{
+            padding:15px 15px ;
+        }
+        .addresses input{
+            padding: 15px 15px;
+            border-radius: 30px;
+            border: 1px solid rgba(161, 161, 161, 0.385);
+            outline: none;
+        }
+        .addresses input:hover{
+            border: 1px solid #75C325;
+        }
+        .addresses .inp-2 select{
+            padding: 15px 15px;
+            border-radius: 30px;
+            border: 1px solid rgba(161, 161, 161, 0.385);
+            outline: none;
+        }
+        .addresses .inp-2 select:hover{
+            border: 1px solid #75C325;
+
+        }
+        .addresses .add-btn {
+            display: flex;
+            justify-content: space-evenly;
+        }
+        .addresses .add-btn .btn-1 button{
+            padding: 10px 22px;
+            background-color: #75C325;
+            color: white;
+            border: none;
+            border-radius: 50px;
+            transition: 0.3s ease-out;
+        }
+        .addresses .add-btn .btn-1 button:hover{
+            background-color: #ff8c00;
+        }
+        .addresses .add-btn .btn-2 button{
+            padding: 10px 22px;
+            background-color: black;
+            color: white;
+            border: none;
+            border-radius: 50px;
+            transition: 0.3s ease-out;
+        }
+        .addresses .add-btn .btn-2  button:hover{
+            background-color: #ff8c00;
+        }
+        .addresses .add-btn .btn-1 a{
+            text-decoration: none;
+            color: white;
+        }
+        .addresses .add-btn .btn-2 a{
+            text-decoration: none;
+            color: white;
+        }
+
+
+
+
+        .footer{
+    background: rgba(0, 0, 0, 0.06)url(assets/footer.webp);
+    background-size: cover;
+    background-blend-mode: darken;
+    width: 100%;
+  }
+  .footer.footer-top {
+    padding: 60px 0 30px 0;
+    background: #fff;
+  }
+  
+  .footer.footer-top .footer-contact {
+    margin-bottom: 30px;
+  }
+
+  .footer .footer-top .footer-contact p {
+    font-size: 19px;
+    line-height: 24px;
+    color: white;
+  }
+  
+  .footer .footer-top h4 {
+    font-size: 21px;
+    font-weight: bold;
+    color: white;
+    position: relative;
+    padding-bottom: 12px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-style: italic;
+  }
+  
+  .footer .footer-top .footer-links {
+    margin-bottom: 30px;
+  }
+  
+  .footer .footer-top .footer-links ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .footer .footer-top .footer-links ul i {
+    padding-right: 2px;
+    color: #fff;
+    font-size: 22px;
+    line-height: 1;
+  }
+  
+  .footer .footer-top .footer-links ul li {
+    padding: 10px 0;
+    display: flex;
+    align-items: center;
+  }
+  
+  .footer .footer-top .footer-links ul li:first-child {
+    padding-top: 0;
+  }
+  .footer .footer-top .footer-links ul a {
+    color: white;
+    transition: 0.3s;
+    display: inline-block;
+    line-height: 1;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 400;
+  }
+  
+  .footer .footer-top .footer-links ul a:hover {
+    text-decoration: none;
+    color: #89c74a;
+  }
+  .footer-bottom {
+    border-top: 1px solid #ccc;
+    color: white;
+  }
+  .footer-bottom .copyright {
+    float: left;
+    font-size: 23px;
+  }
+  
+  .footer-bottom .credits {
+    float: right;
+    font-size: 23px;
+  }
+    </style>
+</head>
+
+<body>
+    <!-- start Navbar  -->
+    <header>
+        <nav class="navbar navbar-expand-lg">
+            <div class="container-fluid ">
+                <a class="navbar-brand" href="index.html"><img src="Product img/logo.webp" alt="" class="img-fluid"></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse  " id="navbarNavDropdown">
+                    <ul class="navbar-nav m-auto">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="about.html" >About Us</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="blog.html" >Blog</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="feq.html" >FAQ</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="contact.html">Contact</a>
+                        </li>
+                        <div style="display: flex;" class="">
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="login.html" style="color: #75C325;"><i class='bx bx-user'></i></a>
+                            </li>
+                            <li class="nav-item ">
+                                <a class="nav-link active" aria-current="page" href="shoping-cart.html"><i
+                                        class='bx bx-cart-alt'></i></a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="wishlist.html"><i class='bx bx-heart'></i></a>
+                            </li>
+                        </div>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <!-- end Navbar  -->
+    <!-- Blog start  -->
+    <section class="Account">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 col-md-12 col-sm-12 col-12 py-4">
+                    <h1>Account</h1>
+                    <h6><a href="#">Home</a> / Account</h6>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="addresses py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-2 col-md-2 col-sm-12 col-12"></div>
+                <div class="col-lg-8 col-md-8 col-sm-12 col-12">
+                    <div class="addresses-text py-5">
+                        <h1>Addresses</h1>
+                        <br><br>
+                        <a href="profile.html">Return to Account details</a>
+                        <br><br>
+                        <div class="add-a py-5">
+                            <a href="#">Add A New Address </a>
+                        </div>
+                    </div>
+                    <div class="add-new">
+                        <div>
+                            <h2>Add a new address</h2>
+                        </div>
+                        <div class="inp-1">
+                            <input type="text" placeholder="First Name" required>
+                            <input type="text" placeholder="Last Name" required>
+                        </div>
+                        <div class="inp-2">
+                            <input type="text" placeholder="Company" required>
+                            <br><br>
+                            <input type="text" placeholder="Address 1" required>
+                            <br><br>
+                            <input type="text" placeholder="Addres 2" required>
+                            <br><br>
+                            <input type="text" placeholder="City" required>
+                            <br><br>
+                            <h6>Country/region</h6>
+                            <select>
+                                <option value="---">---</option>
+                                <option>Pakistan</option>
+                                <option>China</option>
+                                <option>India</option>
+                            </select>
+                            <br><br>
+                            <input type="text" placeholder="Postal/Zip Code" required>
+                            <br><br>
+                            <input type="text" placeholder="Phone" required>
+                            <br>
+                        </div>
+                        <div class="address-defalut-checkbox">
+                            <input type="checkbox" id="address_default_address_new">
+                            <label for="address_default_address_new">Set as default address</label>
+                        </div>
+                        <div class="add-btn py-4" >
+                            <div class="btn-1">
+                                <button> Add Address</button>
+                            </div>
+                            <div class="btn-2">
+                                <button type="reset"><a href="Addresses.html">Cancel</a></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-2 col-sm-12 col-12"></div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- blog end  -->
+    <!-- footer start  -->
+    <br><br>
+    <section class="footer py-5">
+        <div class="footer-top pt-5 mt-5">
+            <div class="container">
+                <div class="row gy-3">
+
+                    <div class="col-lg-3 col-md-6 footer-contact">
+                        <img src="assets/logo.webp" class="img-fluid mt-3">
+                        <p class="mt-4">
+                            No: 58 A, East Madison<br>
+                            Street, Baltimore, MD,<br>
+                            USA 4508<br><br>
+                            <strong>Phone:</strong> 423-845-6570<br>
+                            <strong>Email:</strong> random@email.com<br>
+                        </p>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6 footer-links">
+                        <h4>Help</h4>
+                        <ul>
+                            <li><i class="bx bx-chevron-right"></i> <a href="#">Search</a></li>
+                            <li><i class="bx bx-chevron-right"></i> <a href="#">Help</a></li>
+                            <li><i class="bx bx-chevron-right"></i> <a href="#">Information</a></li>
+                            <li><i class="bx bx-chevron-right"></i> <a href="#">Shipping info</a></li>
+                            <li><i class="bx bx-chevron-right"></i> <a href="#">Privacy policy</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6 footer-links">
+                        <h4>Support</h4>
+                        <ul>
+                            <li><i class="bx bx-chevron-right"></i> <a href="#">Contact</a></li>
+                            <li><i class="bx bx-chevron-right"></i> <a href="#">About Us</a></li>
+                            <li><i class="bx bx-chevron-right"></i> <a href="#">Carrers</a></li>
+                            <li><i class="bx bx-chevron-right"></i> <a href="#">Refund $ Return</a></li>
+                            <li><i class="bx bx-chevron-right"></i> <a href="#">Deliveries</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6 footer-links">
+                        <h4>Information</h4>
+                        <ul>
+                            <li><i class="bx bx-chevron-right"></i> <a href="#">Search Terms</a></li>
+                            <li><i class="bx bx-chevron-right"></i> <a href="#">Advance Search</a></li>
+                            <li><i class="bx bx-chevron-right"></i> <a href="#">Help $ FAQs</a></li>
+                            <li><i class="bx bx-chevron-right"></i> <a href="#">Store Help</a></li>
+                            <li><i class="bx bx-chevron-right"></i> <a href="#">Orders $ Returns</a></li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+        <div class="container footer-bottom clearfix">
+            <div class="copyright mt-5">
+                &copy; Copyright <strong><span> Groca</span></strong>. All Rights Reserved
+            </div>
+            <div class="credits mt-5">
+                <!-- All the links in the footer should remain intact. -->
+                <!-- You can delete the links only if you purchased the pro version. -->
+                <!-- Licensing information: https://bootstrapmade.com/license/ -->
+                <!-- Purchase the pro version with working PHP/AJAX contact form: https://bootstrapmade.com/arsha-free-bootstrap-html-template-corporate/ -->
+                Designed by <a href="https://bootstrapmade.com/">AHMAD USMAN</a>
+            </div>
+        </div>
+
+    </section>
+    <!-- footer end  -->
+
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+        integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js"
+        integrity="sha384-0pUGZvbkm6XF6gxjEnlmuGrJXVbNuzT9qBBavbLwCsOGabYfZo0T0to5eqruptLy"
+        crossorigin="anonymous"></script>
+    <script src="https://unpkg.com/boxicons@2.1.4/dist/boxicons.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+</body>
+
+</html>

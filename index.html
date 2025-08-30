@@ -1,0 +1,1290 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="	https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="	https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100. n .900&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Clicker+Script&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Home</title>
+</head>
+
+<body>
+    <!-- Header Section start -->
+    <header>
+        <nav class="navbar navbar-expand-lg">
+            <div class="container-fluid ">
+                <a class="navbar-brand" href="index.html"><img src="Product img/logo.webp" alt="" class="img-fluid"
+                        style="width: 125px;"></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse  " id="navbarNavDropdown">
+                    <ul class="navbar-nav m-auto">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="index.html"
+                                style="color: #75C325;">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="about.html">About Us</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="blog.html">Blog</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="feq.html">FAQ</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="contact.html">Contact</a>
+                        </li>
+                        <div style="display: flex;" class="ms-5">
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="login.html"><i
+                                        class='bx bx-user'></i></a>
+                            </li>
+                            <li class="nav-item ">
+                                <a class="nav-link active" aria-current="page" href="shoping-cart.html"><i
+                                        class='bx bx-cart-alt'></i></a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="wishlist.html"><i
+                                        class='bx bx-heart'></i></a>
+                            </li>
+                        </div>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <div class="container mt-4">
+            <div class="row gy-3">
+                <div class="col-lg-4 col-md-4 col-sm-12 col-12">
+                    <select name="All Categories" id="All Catgories">
+                        <option value="All Categories">All Categories</option>
+                        <option value="All Categories"><a href="#">Fruit</a></option>
+                        <option value="All Categories"><a href="#">Vegetables</a></option>
+                        <option value="All Categories"><a href="#">Flour</a></option>
+                        <option value="All Categories"><a href="#">Cookies</a></option>
+                        <option value="All Categories"><a href="#">Flour</a></option>
+                    </select>
+                </div>
+                <div class="col-lg-8 col-md-8 col-sm-12 col-12">
+                    <div class="search-container">
+                        <form action="/action_page.php">
+                            <input type="text" placeholder="Search.." name="search">
+                            <button type="submit"><i class="fa-solid fa-magnifying-glass text-white"></i></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- Section 2 start -->
+    <div id="slider-section">
+        <div id="slide1" class="slide active">
+            <div class="content text-center text-white mt-5">
+                <img src="assets/slider-icon.png" class="img-fluid me-5">
+                <h4 class="mt-2">100% Healthy & Affordable</h4>
+                <h1>Organic<br>Vegetables</h1>
+                <p>Small Changes Big Difference</p>
+                <button type="Submit" class="btn w-50">Shop Now</button>
+            </div>
+        </div>
+        <div id="slide2" class="slide">
+            <div class="content text-center p-3">
+                <h5>GROCA</h5>
+                <h1>Vegetables 100%</h1>
+                <h6>Organic</h6>
+                <p>Natural Health Care Ingredients</p>
+                <h4>50% OFF</h4>
+                <button type="submit" class="btn mt-3">Shop Now</button>
+            </div>
+        </div>
+        <div id="slide3" class="slide3">
+            <div class="content">
+                <h4>Natural Health Care Ingredients</h4>
+                <h1>Grocery Shopping</h1>
+                <p>Save upto 30% off</p>
+                <button type="Submit" class="btn">Shop Now</button>
+            </div>
+        </div>
+    </div>
+    <!-- section catgory -->
+    <section class="catag" style="margin-top: -40px;">
+        <div class="container">
+            <div class="items">
+                <div>
+                    <a href="#"><img src="assets/sasta-logo.jpg" alt=""></a>
+                    <a href="#">
+                        <h4 class="text-center mt-3" style="color: #EF8120;">Basket</h4>
+                    </a>
+                </div>
+                <div>
+                    <a href="#"><img src="assets/sasta-logo.jpg" alt="" style="background: #fedede;"></a>
+                    <a href="#">
+                        <h4 class="text-center mt-3" style="color: #EF8120;">Drink</h4>
+                    </a>
+                </div>
+                <div>
+                    <a href="#"><img src="assets/sasta-logo.jpg" alt="" style="background: #CCE8D7;"></a>
+                    <a href="#">
+                        <h4 class="text-center mt-3" style="color: #EF8120;">Fruit</h4>
+                    </a>
+                </div>
+                <div>
+                    <a href="#"><img src="assets/sasta-logo.jpg" style="background: #FBF9C9;"></a>
+                    <a href="#">
+                        <h4 class="text-center mt-2" style="color: #EF8120;">Vegetables</h4>
+                    </a>
+                </div>
+                <div>
+                    <a href=""><img src="assets/sasta-logo.jpg" style="background: #FFD8ED;"></a>
+                    <a href="">
+                        <h4 class="text-center mt-3" style="color: #EF8120;">Food</h4>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- section 3 start -->
+    <section class="fort py-4">
+        <div class="container">
+            <div class="row gy-3">
+                <div class="col-lg-6 col-md-6 col-sm-12 col-12">
+                    <div class="fort-dev py-5">
+                        <div class="fort-img">
+                            <img src="assets/image.png" alt="" class="img-fluid">
+                        </div>
+                        <div class="fort-text m-auto">
+                            <h3>Veggies</h3>
+                            <p><span>100%</span> Organic<br>Products</p>
+                            <button type="submit" class="btn w-100 mr-5">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-md-6 col-sm-12 col-12">
+                    <div class="fort-dev py-5" style="background: #fff08a;">
+                        <div class="fort-img">
+                            <img src="assets/image1.png" alt="" class="img-fluid">
+                        </div>
+                        <div class="fort-text m-auto">
+                            <h3>Fruits</h3>
+                            <p><span>100%</span> Fresh<br>Products</p>
+                            <button type="submit" class="btn w-100 mr-5">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- section 4 start -->
+    <section class="products py-5">
+        <div class="container">
+            <div class="head text-center">
+                <h1>Our Products</h1>
+                <p>Mauris vitae ultricies leo integer malesuada nunc vel in arcu cursus</p>
+            </div>
+            <div class="items pt-5">
+                <div>
+                    <img src="assets/icon-6.webp" alt="">
+                    <h4 class="text-center mt-3">Milk</h4>
+                </div>
+                <div>
+                    <img src="assets/icon-5.webp" alt="" style="background: #fedede;">
+                    <h4 class="text-center mt-3">Fruit</h4>
+                </div>
+                <div>
+                    <img src="assets/icon-4.webp" alt="" style="background: #CCE8D7;">
+                    <h4 class="text-center mt-3">Flour</h4>
+                </div>
+                <div>
+                    <img src="assets/icon-3.webp" style="background: #FBF9C9;">
+                    <h4 class="text-center mt-2">Meat</h4>
+                </div>
+                <div>
+                    <img src="assets/icon-2.webp" style="background: #FFD8ED;">
+                    <h4 class="text-center mt-3">Vegetables</h4>
+                </div>
+                <div>
+                    <img src="assets/icon-1.webp" style="background:#CCE8D7;">
+                    <h4 class="text-center mt-3">Eggs</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- section 5 start -->
+    <section class="all-collection py-3">
+        <div class="container ">
+            <div class="row gy-3 text-center">
+                <div class="col-lg-4 col-md-4 col-sm-12 col-12">
+                    <div class="cll">
+                        <div class="pro-img" style="overflow: hidden;">
+                            <img src="assets/product-1.webp" alt="" class="img-fluid">
+                        </div>
+                        <div class="Product-nam py-5">
+                            <h5><a href="#">Horse Gram</a></h5>
+                            <div style="display: flex;text-align: center;justify-content: center;" class="mt-3">
+                                <i class="fa fa-solid fa-star" style="color: #F9D244;"></i><br>
+                                <i class="fa fa-solid fa-star" style="color: #F9D244;"></i><br>
+                                <i class="fa fa-solid fa-star" style="color: #F9D244;"></i><br>
+                                <i class="fa fa-solid fa-star" style="color: #F9D244;"></i><br>
+                                <i class="fa fa-solid fa-star" style="color: #F9D244;"></i><br>
+                            </div>
+                            <a href="#" class="mt-3">$4.69</a><br><br>
+                            <button type="button" class="btn" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                                Add to cart
+                            </button>
+                            <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel"
+                                aria-hidden="true">
+                                <div class="modal-dialog modal-lg">
+                                    <div class="modal-content">
+                                        <div class="modal-header">
+                                            <h1 class="modal-title fs-1" id="exampleModalLabel"
+                                                style="font-family: Georgia, 'Times New Roman', Times, serif;font-style: italic;font-weight: bold;">
+                                                Your Cart</h1>
+                                            <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                                aria-label="Close"></button>
+                                        </div>
+                                        <div class="modal-body">
+                                            <div class="container">
+                                                <div class="row text-center">
+                                                    <div class="col-lg-5 col-md-4 col-sm-12 col-12">
+                                                        <img src="assets/pro-8-removebg-preview.png" class="img-fluid">
+                                                    </div>
+                                                    <div class="col-lg-7 col-md-8 col-sm-12 col-12 mt-4"
+                                                        style="text-align: justify;">
+                                                        <h1>Coco Cookies</h1>
+                                                        <h5>Quantity: 75 g,</h5>
+                                                        <h5>Container Type: Packet</h5>
+                                                        <h5>Rich In: Dietary Fiber</h5>
+                                                        <h6 class="mt-2" style="color: #89c74a;font-weight: 660;">$56.78
+                                                        </h6>
+                                                        <div class="mt-3">
+                                                            <button type="btn"
+                                                                style="background: none;color: black;border: 1px solid black;border-radius: 0%;">-</button>
+                                                            <button type="btn"
+                                                                style="background: none;color: black;border: 1px solid black;border-radius: 0%;">2</button>
+                                                            <button type="btn"
+                                                                style="background: none;color: black;border: 1px solid black;border-radius: 0%;">+</button>
+                                                            <i class="fa-solid fa-trash fs-3 ms-5"
+                                                                style="background: #89c74a;padding: 15px;color: white;border-radius: 50%;"></i>
+                                                        </div>
+                                                    </div>
+
+                                                </div>
+
+                                            </div>
+                                            <div class="mt-5">
+                                                <select name="" id=""
+                                                    style="width: 100%;padding: 15px;outline: none;border-right: none;border-left: none;">
+                                                    <option value="">Order Special instructions</option>
+                                                </select>
+                                            </div>
+                                            <div style="display: flex;font-weight: bold;" class="mt-4">
+                                                <h5>Subtotal</h5>
+                                                <h5 class="ms-auto">$108.94 USD</h5>
+                                            </div>
+                                            <p style="font-size: 22px;" class="mt-3">Taxes and shipping calculated at
+                                                checkout</p>
+
+
+                                            <div class="mt-5">
+                                                <a href="shoping-cart.html" type="submit" class="btn"
+                                                    style="background: #75C325;color: white;padding: 15px;border-radius: 32px;">View
+                                                    Cart</a>
+                                                <a href="" type="submit" class="btn ms-5"
+                                                    style="background: #75C325;color: white;padding: 15px;border-radius: 32px;">Check
+                                                    Out</a>
+                                            </div>
+                                        </div>
+
+
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-4 col-sm-12 col-12">
+                    <div class="cll">
+                        <div class="pro-img" style="overflow: hidden;">
+                            <img src="assets/product-2.webp" alt="" class="img-fluid">
+                        </div>
+                        <div class="Product-nam py-5">
+                            <h5><a href="#">Coco Cookies</a></h5>
+                            <div style="display: flex;text-align: center;justify-content: center;" class="mt-3">
+                                <i class="fa fa-solid fa-star" style="color: #F9D244;"></i><br>
+                                <i class="fa fa-solid fa-star" style="color: #F9D244;"></i><br>
+                                <i class="fa fa-solid fa-star" style="color: #F9D244;"></i><br>
+                                <i class="fa fa-solid fa-star" style="color: #F9D244;"></i><br>
+                                <i class="fa fa-solid fa-star" style="color: #F9D244;"></i><br>
+                            </div>
+                            <a href="#" class="mt-3">$2.54</a><br><br>
+                            <button type="button" class="btn" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                                Add to cart
+                            </button>
+                            <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel"
+                                aria-hidden="true">
+                                <div class="modal-dialog modal-lg">
+                                    <div class="modal-content">
+                                        <div class="modal-header">
+                                            <h1 class="modal-title fs-1" id="exampleModalLabel"
+                                                style="font-family: Georgia, 'Times New Roman', Times, serif;font-style: italic;font-weight: bold;">
+                                                Your Cart</h1>
+                                            <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                                aria-label="Close"></button>
+                                        </div>
+                                        <div class="modal-body">
+                                            <div class="container">
+                                                <div class="row text-center">
+                                                    <div class="col-lg-5 col-md-4 col-sm-12 col-12">
+                                                        <img src="assets/pro-8-removebg-preview.png" class="img-fluid">
+                                                    </div>
+                                                    <div class="col-lg-7 col-md-8 col-sm-12 col-12 mt-4"
+                                                        style="text-align: justify;">
+                                                        <h1>Coco Cookies</h1>
+                                                        <h5>Quantity: 75 g,</h5>
+                                                        <h5>Container Type: Packet</h5>
+                                                        <h5>Rich In: Dietary Fiber</h5>
+                                                        <h6 class="mt-2" style="color: #89c74a;font-weight: 660;">$56.78
+                                                        </h6>
+                                                        <div class="mt-3">
+                                                            <button type="btn"
+                                                                style="background: none;color: black;border: 1px solid black;border-radius: 0%;">-</button>
+                                                            <button type="btn"
+                                                                style="background: none;color: black;border: 1px solid black;border-radius: 0%;">2</button>
+                                                            <button type="btn"
+                                                                style="background: none;color: black;border: 1px solid black;border-radius: 0%;">+</button>
+                                                            <i class="fa-solid fa-trash fs-3 ms-5"
+                                                                style="background: #89c74a;padding: 15px;color: white;border-radius: 50%;"></i>
+                                                        </div>
+                                                    </div>
+
+                                                </div>
+
+                                            </div>
+                                            <div class="mt-5">
+                                                <select name="" id=""
+                                                    style="width: 100%;padding: 15px;outline: none;border-right: none;border-left: none;">
+                                                    <option value="">Order Special instructions</option>
+                                                </select>
+                                            </div>
+                                            <div style="display: flex;font-weight: bold;" class="mt-4">
+                                                <h5>Subtotal</h5>
+                                                <h5 class="ms-auto">$108.94 USD</h5>
+                                            </div>
+                                            <p style="font-size: 22px;" class="mt-3">Taxes and shipping calculated at
+                                                checkout</p>
+
+
+                                            <div class="mt-5">
+                                                <a href="shoping-cart.html" type="submit" class="btn"
+                                                    style="background: #75C325;color: white;padding: 15px;border-radius: 32px;">View
+                                                    Cart</a>
+                                                <a href="" type="submit" class="btn ms-5"
+                                                    style="background: #75C325;color: white;padding: 15px;border-radius: 32px;">Check
+                                                    Out</a>
+                                            </div>
+                                        </div>
+
+
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-4 col-sm-12 col-12">
+                    <div class="cll">
+                        <div class="pro-img" style="overflow: hidden;">
+                            <img src="assets/product-3.webp" alt="" class="img-fluid">
+                        </div>
+                        <div class="Product-nam py-5">
+                            <h5><a href="#">Vetch Seeds</a></h5>
+                            <div style="display: flex;text-align: center;justify-content: center;" class="mt-3">
+                                <i class="fa fa-solid fa-star" style="color: #F9D244;"></i><br>
+                                <i class="fa fa-solid fa-star" style="color: #F9D244;"></i><br>
+                                <i class="fa fa-solid fa-star" style="color: #F9D244;"></i><br>
+                                <i class="fa fa-solid fa-star" style="color: #F9D244;"></i><br>
+                                <i class="fa fa-solid fa-star" style="color: #F9D244;"></i><br>
+                            </div>
+                            <a href="#" class="mt-3">$9.64</a><br><br>
+                            <button type="button" class="btn" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                                Add to cart
+                            </button>
+                            <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel"
+                                aria-hidden="true">
+                                <div class="modal-dialog modal-lg">
+                                    <div class="modal-content">
+                                        <div class="modal-header">
+                                            <h1 class="modal-title fs-1" id="exampleModalLabel"
+                                                style="font-family: Georgia, 'Times New Roman', Times, serif;font-style: italic;font-weight: bold;">
+                                                Your Cart</h1>
+                                            <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                                aria-label="Close"></button>
+                                        </div>
+                                        <div class="modal-body">
+                                            <div class="container">
+                                                <div class="row text-center">
+                                                    <div class="col-lg-5 col-md-4 col-sm-12 col-12">
+                                                        <img src="assets/pro-8-removebg-preview.png" class="img-fluid">
+                                                    </div>
+                                                    <div class="col-lg-7 col-md-8 col-sm-12 col-12 mt-4"
+                                                        style="text-align: justify;">
+                                                        <h1>Coco Cookies</h1>
+                                                        <h5>Quantity: 75 g,</h5>
+                                                        <h5>Container Type: Packet</h5>
+                                                        <h5>Rich In: Dietary Fiber</h5>
+                                                        <h6 class="mt-2" style="color: #89c74a;font-weight: 660;">$56.78
+                                                        </h6>
+                                                        <div class="mt-3">
+                                                            <button type="btn"
+                                                                style="background: none;color: black;border: 1px solid black;border-radius: 0%;">-</button>
+                                                            <button type="btn"
+                                                                style="background: none;color: black;border: 1px solid black;border-radius: 0%;">2</button>
+                                                            <button type="btn"
+                                                                style="background: none;color: black;border: 1px solid black;border-radius: 0%;">+</button>
+                                                            <i class="fa-solid fa-trash fs-3 ms-5"
+                                                                style="background: #89c74a;padding: 15px;color: white;border-radius: 50%;"></i>
+                                                        </div>
+                                                    </div>
+
+                                                </div>
+
+                                            </div>
+                                            <div class="mt-5">
+                                                <select name="" id=""
+                                                    style="width: 100%;padding: 15px;outline: none;border-right: none;border-left: none;">
+                                                    <option value="">Order Special instructions</option>
+                                                </select>
+                                            </div>
+                                            <div style="display: flex;font-weight: bold;" class="mt-4">
+                                                <h5>Subtotal</h5>
+                                                <h5 class="ms-auto">$108.94 USD</h5>
+                                            </div>
+                                            <p style="font-size: 22px;" class="mt-3">Taxes and shipping calculated at
+                                                checkout</p>
+
+
+                                            <div class="mt-5">
+                                                <a href="shoping-cart.html" type="submit" class="btn"
+                                                    style="background: #75C325;color: white;padding: 15px;border-radius: 32px;">View
+                                                    Cart</a>
+                                                <a href="" type="submit" class="btn ms-5"
+                                                    style="background: #75C325;color: white;padding: 15px;border-radius: 32px;">Check
+                                                    Out</a>
+                                            </div>
+                                        </div>
+
+
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="all-collection py-5">
+        <div class="container">
+            <div class="row gy-3 text-center">
+                <div class="col-lg-4 col-md-4 col-sm-12 col-12 ">
+                    <div class="cll">
+                        <div class="pro-img" style="overflow: hidden;">
+                            <img src="assets/product-4.webp" alt="" class="img-fluid">
+                        </div>
+                        <div class="Product-nam py-5">
+                            <h5><a href="#">Butter Cookies</a></h5>
+                            <div style="display: flex;text-align: center;justify-content: center;" class="mt-3">
+                                <i class="fa fa-solid fa-star" style="color: #F9D244;"></i><br>
+                                <i class="fa fa-solid fa-star" style="color: #F9D244;"></i><br>
+                                <i class="fa fa-solid fa-star" style="color: #F9D244;"></i><br>
+                                <i class="fa fa-solid fa-star" style="color: #F9D244;"></i><br>
+                                <i class="fa fa-solid fa-star" style="color: #F9D244;"></i><br>
+                            </div>
+                            <a href="#" class="mt-3">$2.19</a><br><br>
+                            <button type="button" class="btn" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                                Add to cart
+                            </button>
+                            <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel"
+                                aria-hidden="true">
+                                <div class="modal-dialog modal-lg">
+                                    <div class="modal-content">
+                                        <div class="modal-header">
+                                            <h1 class="modal-title fs-1" id="exampleModalLabel"
+                                                style="font-family: Georgia, 'Times New Roman', Times, serif;font-style: italic;font-weight: bold;">
+                                                Your Cart</h1>
+                                            <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                                aria-label="Close"></button>
+                                        </div>
+                                        <div class="modal-body">
+                                            <div class="container">
+                                                <div class="row text-center">
+                                                    <div class="col-lg-5 col-md-4 col-sm-12 col-12">
+                                                        <img src="assets/pro-8-removebg-preview.png" class="img-fluid">
+                                                    </div>
+                                                    <div class="col-lg-7 col-md-8 col-sm-12 col-12 mt-4"
+                                                        style="text-align: justify;">
+                                                        <h1>Coco Cookies</h1>
+                                                        <h5>Quantity: 75 g,</h5>
+                                                        <h5>Container Type: Packet</h5>
+                                                        <h5>Rich In: Dietary Fiber</h5>
+                                                        <h6 class="mt-2" style="color: #89c74a;font-weight: 660;">$56.78
+                                                        </h6>
+                                                        <div class="mt-3">
+                                                            <button type="btn"
+                                                                style="background: none;color: black;border: 1px solid black;border-radius: 0%;">-</button>
+                                                            <button type="btn"
+                                                                style="background: none;color: black;border: 1px solid black;border-radius: 0%;">2</button>
+                                                            <button type="btn"
+                                                                style="background: none;color: black;border: 1px solid black;border-radius: 0%;">+</button>
+                                                            <i class="fa-solid fa-trash fs-3 ms-5"
+                                                                style="background: #89c74a;padding: 15px;color: white;border-radius: 50%;"></i>
+                                                        </div>
+                                                    </div>
+
+                                                </div>
+
+                                            </div>
+                                            <div class="mt-5">
+                                                <select name="" id=""
+                                                    style="width: 100%;padding: 15px;outline: none;border-right: none;border-left: none;">
+                                                    <option value="">Order Special instructions</option>
+                                                </select>
+                                            </div>
+                                            <div style="display: flex;font-weight: bold;" class="mt-4">
+                                                <h5>Subtotal</h5>
+                                                <h5 class="ms-auto">$108.94 USD</h5>
+                                            </div>
+                                            <p style="font-size: 22px;" class="mt-3">Taxes and shipping calculated at
+                                                checkout</p>
+
+
+                                            <div class="mt-5">
+                                                <a href="shoping-cart.html" type="submit" class="btn"
+                                                    style="background: #75C325;color: white;padding: 15px;border-radius: 32px;">View
+                                                    Cart</a>
+                                                <a href="" type="submit" class="btn ms-5"
+                                                    style="background: #75C325;color: white;padding: 15px;border-radius: 32px;">Check
+                                                    Out</a>
+                                            </div>
+                                        </div>
+
+
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-4 col-sm-12 col-12 ">
+                    <div class="cll">
+                        <div class="pro-img" style="overflow: hidden;">
+                            <img src="assets/Shop-13.webp" alt="" class="img-fluid">
+                        </div>
+                        <div class="Product-nam py-5">
+                            <h5><a href="#">Fish Curry</a></h5>
+                            <div style="display: flex;text-align: center;justify-content: center;" class="mt-3">
+                                <i class="fa fa-solid fa-star" style="color: #F9D244;"></i><br>
+                                <i class="fa fa-solid fa-star" style="color: #F9D244;"></i><br>
+                                <i class="fa fa-solid fa-star" style="color: #F9D244;"></i><br>
+                                <i class="fa fa-solid fa-star" style="color: #F9D244;"></i><br>
+                                <i class="fa fa-solid fa-star" style="color: #F9D244;"></i><br>
+                            </div>
+                            <a href="#" class="mt-3">$16.19</a><br><br>
+                            <button type="button" class="btn" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                                Add to cart
+                            </button>
+                            <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel"
+                                aria-hidden="true">
+                                <div class="modal-dialog modal-lg">
+                                    <div class="modal-content">
+                                        <div class="modal-header">
+                                            <h1 class="modal-title fs-1" id="exampleModalLabel"
+                                                style="font-family: Georgia, 'Times New Roman', Times, serif;font-style: italic;font-weight: bold;">
+                                                Your Cart</h1>
+                                            <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                                aria-label="Close"></button>
+                                        </div>
+                                        <div class="modal-body">
+                                            <div class="container">
+                                                <div class="row text-center">
+                                                    <div class="col-lg-5 col-md-4 col-sm-12 col-12">
+                                                        <img src="assets/pro-8-removebg-preview.png" class="img-fluid">
+                                                    </div>
+                                                    <div class="col-lg-7 col-md-8 col-sm-12 col-12 mt-4"
+                                                        style="text-align: justify;">
+                                                        <h1>Coco Cookies</h1>
+                                                        <h5>Quantity: 75 g,</h5>
+                                                        <h5>Container Type: Packet</h5>
+                                                        <h5>Rich In: Dietary Fiber</h5>
+                                                        <h6 class="mt-2" style="color: #89c74a;font-weight: 660;">$56.78
+                                                        </h6>
+                                                        <div class="mt-3">
+                                                            <button type="btn"
+                                                                style="background: none;color: black;border: 1px solid black;border-radius: 0%;">-</button>
+                                                            <button type="btn"
+                                                                style="background: none;color: black;border: 1px solid black;border-radius: 0%;">2</button>
+                                                            <button type="btn"
+                                                                style="background: none;color: black;border: 1px solid black;border-radius: 0%;">+</button>
+                                                            <i class="fa-solid fa-trash fs-3 ms-5"
+                                                                style="background: #89c74a;padding: 15px;color: white;border-radius: 50%;"></i>
+                                                        </div>
+                                                    </div>
+
+                                                </div>
+
+                                            </div>
+                                            <div class="mt-5">
+                                                <select name="" id=""
+                                                    style="width: 100%;padding: 15px;outline: none;border-right: none;border-left: none;">
+                                                    <option value="">Order Special instructions</option>
+                                                </select>
+                                            </div>
+                                            <div style="display: flex;font-weight: bold;" class="mt-4">
+                                                <h5>Subtotal</h5>
+                                                <h5 class="ms-auto">$108.94 USD</h5>
+                                            </div>
+                                            <p style="font-size: 22px;" class="mt-3">Taxes and shipping calculated at
+                                                checkout</p>
+
+
+                                            <div class="mt-5">
+                                                <a href="shoping-cart.html" type="submit" class="btn"
+                                                    style="background: #75C325;color: white;padding: 15px;border-radius: 32px;">View
+                                                    Cart</a>
+                                                <a href="" type="submit" class="btn ms-5"
+                                                    style="background: #75C325;color: white;padding: 15px;border-radius: 32px;">Check
+                                                    Out</a>
+                                            </div>
+                                        </div>
+
+
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-4 col-sm-12 col-12 ">
+                    <div class="cll">
+                        <div class="pro-img" style="overflow: hidden;">
+                            <img src="assets/Shop-22_df2f4015-e37d-4ae2-9fa8-876e15e78566.webp" alt=""
+                                class="img-fluid">
+                        </div>
+                        <div class="Product-nam py-5">
+                            <h5><a href="#">Beetroot</a></h5>
+                            <div style="display: flex;text-align: center;justify-content: center;" class="mt-3">
+                                <i class="fa fa-solid fa-star" style="color: #F9D244;"></i><br>
+                                <i class="fa fa-solid fa-star" style="color: #F9D244;"></i><br>
+                                <i class="fa fa-solid fa-star" style="color: #F9D244;"></i><br>
+                                <i class="fa fa-solid fa-star" style="color: #F9D244;"></i><br>
+                                <i class="fa fa-solid fa-star" style="color: #F9D244;"></i><br>
+                            </div>
+                            <a href="#" class="mt-3">$16.19</a><br><br>
+                            <button type="button" class="btn" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                                Add to cart
+                            </button>
+                            <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel"
+                                aria-hidden="true">
+                                <div class="modal-dialog modal-lg">
+                                    <div class="modal-content">
+                                        <div class="modal-header">
+                                            <h1 class="modal-title fs-1" id="exampleModalLabel"
+                                                style="font-family: Georgia, 'Times New Roman', Times, serif;font-style: italic;font-weight: bold;">
+                                                Your Cart</h1>
+                                            <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                                aria-label="Close"></button>
+                                        </div>
+                                        <div class="modal-body">
+                                            <div class="container">
+                                                <div class="row text-center">
+                                                    <div class="col-lg-5 col-md-4 col-sm-12 col-12">
+                                                        <img src="assets/pro-8-removebg-preview.png" class="img-fluid">
+                                                    </div>
+                                                    <div class="col-lg-7 col-md-8 col-sm-12 col-12 mt-4"
+                                                        style="text-align: justify;">
+                                                        <h1>Coco Cookies</h1>
+                                                        <h5>Quantity: 75 g,</h5>
+                                                        <h5>Container Type: Packet</h5>
+                                                        <h5>Rich In: Dietary Fiber</h5>
+                                                        <h6 class="mt-2" style="color: #89c74a;font-weight: 660;">$56.78
+                                                        </h6>
+                                                        <div class="mt-3">
+                                                            <button type="btn"
+                                                                style="background: none;color: black;border: 1px solid black;border-radius: 0%;">-</button>
+                                                            <button type="btn"
+                                                                style="background: none;color: black;border: 1px solid black;border-radius: 0%;">2</button>
+                                                            <button type="btn"
+                                                                style="background: none;color: black;border: 1px solid black;border-radius: 0%;">+</button>
+                                                            <i class="fa-solid fa-trash fs-3 ms-5"
+                                                                style="background: #89c74a;padding: 15px;color: white;border-radius: 50%;"></i>
+                                                        </div>
+                                                    </div>
+
+                                                </div>
+
+                                            </div>
+                                            <div class="mt-5">
+                                                <select name="" id=""
+                                                    style="width: 100%;padding: 15px;outline: none;border-right: none;border-left: none;">
+                                                    <option value="">Order Special instructions</option>
+                                                </select>
+                                            </div>
+                                            <div style="display: flex;font-weight: bold;" class="mt-4">
+                                                <h5>Subtotal</h5>
+                                                <h5 class="ms-auto">$108.94 USD</h5>
+                                            </div>
+                                            <p style="font-size: 22px;" class="mt-3">Taxes and shipping calculated at
+                                                checkout</p>
+
+
+                                            <div class="mt-5">
+                                                <a href="shoping-cart.html" type="submit" class="btn"
+                                                    style="background: #75C325;color: white;padding: 15px;border-radius: 32px;">View
+                                                    Cart</a>
+                                                <a href="" type="submit" class="btn ms-5"
+                                                    style="background: #75C325;color: white;padding: 15px;border-radius: 32px;">Check
+                                                    Out</a>
+                                            </div>
+                                        </div>
+
+
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Section 6 start -->
+    <section class="Special-products py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 col-md-6 col-sm-12 col-12 py-5">
+                    <div class="text mt-5">
+                        <h2>Special Discount For All Grocery<br><span>Products</span></h2>
+                        <p>Turpis tincidunt id aliquet risus feugiat. Pretium vulputate sapien nec sagittis aliquam. Ac
+                            tortor vitae purus faucibus ornare suspendisse sed nisi. Amet risus nullam eget felis eget
+                            nunc lobortis mattis aliquam.</p>
+                        <div>
+                            <button type="submit" class="btn">Buy Now</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-md-6 col-sm-12 col-12"></div>
+            </div>
+        </div>
+    </section>
+    <!-- section 7 start -->
+    <section class="special py-5 mt-5">
+        <div class="container">
+            <div class="head text-center">
+                <h1>Special Products</h1>
+                <p>Mauris vitae ultricies leo integer malesuada nunc vel in arcu cursus</p>
+            </div>
+            <div class="row mt-4">
+                <div class="col-lg-4 col-md-6 col-sm-12 col-12">
+                    <button class="btn ms-4 w-25">save 92%</button>
+                    <div style="display:flex;border: 1px solid #ccc;height: 160px;border-radius: 12px;">
+                        <div>
+                            <img src="assets/Capture-removebg-preview (3).png" class="img-fluid mt-4"
+                                style="width: 190px;">
+                        </div>
+                        <div class="mt-4">
+                            <h5>Watermelon</h5>
+                            <div class="mt-3">
+                                <i class="fa fa-solid fa-star"></i>
+                                <i class="fa fa-solid fa-star"></i>
+                                <i class="fa fa-solid fa-star"></i>
+                                <i class="fa fa-solid fa-star"></i>
+                            </div>
+                            <div style="display: flex;" class="mt-3">
+                                <h4>$6.97</h4>
+                                <p class="ms-3" style="font-size: 20px;">$99.00</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12 col-12">
+                    <button class="btn ms-4 w-25">save 99%</button>
+                    <div style="display:flex;border: 1px solid #ccc;height: 160px;border-radius: 12px;">
+                        <div>
+                            <img src="assets/pro-7-removebg-preview.png" class="img-fluid" style="width: 190px;">
+                        </div>
+                        <div class="mt-4">
+                            <h5>Tomato</h5>
+                            <div class="mt-3">
+                                <i class="fa fa-solid fa-star"></i>
+                                <i class="fa fa-solid fa-star"></i>
+                                <i class="fa fa-solid fa-star"></i>
+                                <i class="fa fa-solid fa-star"></i>
+                            </div>
+                            <div style="display: flex;" class="mt-3">
+                                <h4>$0.47</h4>
+                                <p class="ms-3" style="font-size: 20px;">$401.00</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12 col-12">
+                    <button class="btn ms-4 w-25">save 92%</button>
+                    <div style="display:flex;border: 1px solid #ccc;height: 160px;border-radius: 12px;">
+                        <div>
+                            <img src="assets/pro-2-removebg-preview.png" class="img-fluid" style="width: 190px;">
+                        </div>
+                        <div class="mt-4">
+                            <h5>Coriander</h5>
+                            <div class="mt-3">
+                                <i class="fa fa-solid fa-star"></i>
+                                <i class="fa fa-solid fa-star"></i>
+                                <i class="fa fa-solid fa-star"></i>
+                                <i class="fa fa-solid fa-star"></i>
+                            </div>
+                            <div style="display: flex;" class="mt-3">
+                                <h4>$1.24 </h4>
+                                <p class="ms-3" style="font-size: 20px;">$399.00</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12 col-12 mt-2">
+                    <button class="btn ms-4 w-25">sold out</button>
+                    <div style="display:flex;border: 1px solid #ccc;height: 160px;border-radius: 12px;">
+                        <div>
+                            <img src="assets/pro-3-removebg-preview.png" class="img-fluid" style="width: 190px;">
+                        </div>
+                        <div class="mt-4">
+                            <h5>Eggs</h5>
+                            <div class="mt-3">
+                                <i class="fa fa-solid fa-star"></i>
+                                <i class="fa fa-solid fa-star"></i>
+                                <i class="fa fa-solid fa-star"></i>
+                                <i class="fa fa-solid fa-star"></i>
+                            </div>
+                            <div style="display: flex;" class="mt-3">
+                                <h4>$1.24 </h4>
+                                <p class="ms-3" style="font-size: 20px;">$399.00</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12 col-12 mt-2">
+                    <button class="btn ms-4 w-25">sold out</button>
+                    <div style="display:flex;border: 1px solid #ccc;height: 160px;border-radius: 12px;">
+                        <div>
+                            <img src="assets/pro-4-removebg-preview.png" class="img-fluid" style="width: 190px;">
+                        </div>
+                        <div class="mt-4">
+                            <h5>Chicken Breast</h5>
+                            <div class="mt-3">
+                                <i class="fa fa-solid fa-star"></i>
+                                <i class="fa fa-solid fa-star"></i>
+                                <i class="fa fa-solid fa-star"></i>
+                                <i class="fa fa-solid fa-star"></i>
+                            </div>
+                            <div style="display: flex;" class="mt-3">
+                                <h4>$1.24 </h4>
+                                <p class="ms-3" style="font-size: 20px;">$399.00</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12 col-12 mt-2">
+                    <button class="btn ms-4 w-25">sold out</button>
+                    <div style="display:flex;border: 1px solid #ccc;height: 160px;border-radius: 12px;">
+                        <div>
+                            <img src="assets/pro-8-removebg-preview.png" class="img-fluid mt-3" style="width: 190px;">
+                        </div>
+                        <div class="mt-4">
+                            <h5>Badam</h5>
+                            <div class="mt-3">
+                                <i class="fa fa-solid fa-star"></i>
+                                <i class="fa fa-solid fa-star"></i>
+                                <i class="fa fa-solid fa-star"></i>
+                                <i class="fa fa-solid fa-star"></i>
+                            </div>
+                            <div style="display: flex;" class="mt-3">
+                                <h4>$1.24 </h4>
+                                <p class="ms-3" style="font-size: 20px;">$399.00</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12 col-12 mt-3">
+                    <div style="display:flex;border: 1px solid #ccc;height: 160px;border-radius: 12px;">
+                        <div>
+                            <img src="assets/pro-8-removebg-preview.png" class="img-fluid mt-1" style="width: 190px;">
+                        </div>
+                        <div class="mt-4">
+                            <h5>Nuts & Cookies</h5>
+                            <div class="mt-3">
+                                <i class="fa fa-solid fa-star"></i>
+                                <i class="fa fa-solid fa-star"></i>
+                                <i class="fa fa-solid fa-star"></i>
+                                <i class="fa fa-solid fa-star"></i>
+                            </div>
+                            <div style="display: flex;" class="mt-3">
+                                <h4>$1.24 </h4>
+                                <p class="ms-3" style="font-size: 20px;">$399.00</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12 col-12 mt-3">
+                    <div style="display:flex;border: 1px solid #ccc;height: 160px;border-radius: 12px;">
+                        <div>
+                            <img src="assets/pro-6-removebg-preview.png" class="img-fluid mt-1" style="width: 190px;">
+                        </div>
+                        <div class="mt-4">
+                            <h5>TM Rice</h5>
+                            <div class="mt-3">
+                                <i class="fa fa-solid fa-star"></i>
+                                <i class="fa fa-solid fa-star"></i>
+                                <i class="fa fa-solid fa-star"></i>
+                                <i class="fa fa-solid fa-star"></i>
+                            </div>
+                            <div style="display: flex;" class="mt-3">
+                                <h4>$1.24 </h4>
+                                <p class="ms-3" style="font-size: 20px;">$399.00</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12 col-12">
+                    <button class="btn ms-4 w-25">save 92%</button>
+                    <div style="display:flex;border: 1px solid #ccc;height: 160px;border-radius: 12px;">
+                        <div>
+                            <img src="assets/pro-5-removebg-preview.png" class="img-fluid" style="width: 190px;">
+                        </div>
+                        <div class="mt-3">
+                            <h5>Flower Mashroom</h5>
+                            <div class="mt-">
+                                <i class="fa fa-solid fa-star"></i>
+                                <i class="fa fa-solid fa-star"></i>
+                                <i class="fa fa-solid fa-star"></i>
+                                <i class="fa fa-solid fa-star"></i>
+                            </div>
+                            <div style="display: flex;" class="mt-3">
+                                <h4>$1.24 </h4>
+                                <p style="font-size: 20px;">$399.00</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Section 8 start -->
+    <section class="review py-5">
+        <div class="head text-center mt-5">
+            <h1>Our Client Say</h1>
+            <p>Tellus pellentesque eu tincidunt tortor aliquam nulla facilisi cras</p>
+        </div>
+        <div class="container mt-5">
+            <div class="detail p-3 text-center">
+                <img src="assets/team-3.webp">
+                <div class="text mt-3">
+                    <h4>MC Berry Walter</h4>
+                    <span>Food Analyst</span>
+                </div>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ad at cumque vero molestiae sunt omnis
+                    doloribus deleniti, accusamus adipisci rerum nostrum, animi voluptates quis labore quos iste sint
+                    delectus? Tenetur?</p>
+                <div>
+                    <i class="fa fa-solid fa-star"></i>
+                    <i class="fa fa-solid fa-star"></i>
+                    <i class="fa fa-solid fa-star"></i>
+                    <i class="fa fa-solid fa-star"></i>
+                </div>
+            </div>
+        </div>
+
+    </section>
+    <!-- Section 9 start -->
+    <section class="latest py-5">
+        <div class="container">
+            <div class="head text-center mt-5">
+                <h1>Latest News</h1>
+                <p>Est ante in nibh mauris cursus donec enim diam</p>
+            </div>
+            <div class="row gy-4 mt-5">
+                <div class="col-lg-4 col-md-6 col-sm-12 col-12">
+                    <div style="overflow: hidden;">
+                        <img src="assets/blog-1_49ce4b16-fb0a-488e-a203-3a1a84091ced.webp" class="img-fluid">
+                    </div>
+                    <div class="info-latest mt-3">
+                        <div>
+                            <p><i class="fa fa-solid fa-user"
+                                    style=" border: 1px solid #89c74a; padding: 5px; border-radius: 50px;"></i>
+                                Ramamoorthi</p>
+                        </div>
+                        <div>
+                            <p><i class="fa-solid fa-calendar-days"></i> March 26, 2020</p>
+                        </div>
+                    </div>
+                    <div class="text-inf ms-4">
+                        <h4>Best In Quality Fresh Meat & <br>Seafood</h4>
+                        <p class="mt-3">Turpis nunc eget lorem dolor. Pretium quam vulputate dignissim suspendisse in
+                            est ante.
+                            Varius duis at consectetur lorem donec. Praesent semper feugiat nibh sed pulvinar proin.
+                            Suspendisse faucibus interdum posuere...</p>
+                        <button type="submit" class="btn">Read More</button>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12 col-12">
+                    <div style="overflow: hidden;">
+                        <img src="assets/blog-2.webp" class="img-fluid">
+                    </div>
+                    <div class="info-latest mt-3">
+                        <div>
+                            <p><i class="fa fa-solid fa-user"
+                                    style=" border: 1px solid #89c74a; padding: 5px; border-radius: 50px;"></i>
+                                Ramamoorthi</p>
+                        </div>
+                        <div>
+                            <p><i class="fa-solid fa-calendar-days"></i> March 26, 2020</p>
+                        </div>
+                    </div>
+                    <div class="text-inf ms-4">
+                        <h4>Best Way To Eat Dry Fruits And Nuts</h4>
+                        <p class="mt-3">Nunc id cursus metus aliquam eleifend mi in nulla. Aliquam sem et tortor
+                            consequat. Arcu odio ut sem nulla. Pharetra magna ac placerat vestibulum. Potenti nullam ac
+                            tortor vitae purus...</p>
+                        <button type="submit" class="btn">Read More</button>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-sm-12 col-12">
+                    <div style="overflow: hidden;">
+                        <img src="assets/blog-3.webp" class="img-fluid">
+                    </div>
+                    <div class="info-latest mt-3">
+                        <div>
+                            <p><i class="fa fa-solid fa-user"
+                                    style=" border: 1px solid #89c74a; padding: 5px; border-radius: 50px;"></i>
+                                Ramamoorthi</p>
+                        </div>
+                        <div>
+                            <p><i class="fa-solid fa-calendar-days"></i> March 26, 2020</p>
+                        </div>
+                    </div>
+                    <div class="text-inf ms-4">
+                        <h4>Fruits & Vegetable Nutrients For Your Health</h4>
+                        <p class="mt-3">Dolor sit amet consectetur adip elit. Nulla malesuada pellentesque elit eget
+                            gravida cum sociis. Integer vitae justo eget magna fermentum iaculis eu. Enim ut tellus
+                            elementum sagittis vitae et. Tellus molestie...</p>
+                        <button type="submit" class="btn">Read More</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- section 10 start -->
+    <section class="news py-5">
+        <div class="footer-newsletter mt-5">
+            <div class="container">
+                <div class="row gy-4 text-center">
+
+                    <div class="col-lg-3"></div>
+                    <div class="col-lg-6 col-md-6 col-sm-12 col-12 mt-5">
+                        <h3>Subscribe To Our Emails</h3>
+                        <form action="" method="post">
+                            <input type="email" name="email" placeholder="Email Address"><input type="submit"
+                                value="Subscribe">
+                        </form>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-sm-12 col-12">
+                        <img src="assets/tokry.png" style="width: 300px;" data-aos="fade-down" data-aos-easing="linear"
+                            data-aos-duration="1500">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+    <!-- Section 11 start -->
+    <section class="ending-items py-5">
+        <div class="container mt-5 text-center">
+            <img src="assets/clent-1-removebg-preview.png" alt="">
+            <img src="assets/clent-2-removebg-preview.png" alt="">
+            <img src="assets/clent-3-removebg-preview.png" alt="">
+            <img src="assets/clent-4-removebg-preview.png" alt="">
+            <img src="assets/clent-5-removebg-preview.png" alt="">
+            <img src="assets/clent-6-removebg-preview.png" alt="">
+        </div>
+        <div class="container mt-5">
+            <div class="row p-4 gy-3" style="background: #89c74a;border-radius: 10px;position: relative;top: 100px;">
+                <div class="col-lg-3 col-md-6 col-sm-12 col-12" style="display: flex;">
+                    <div>
+                        <i class="fa-solid fa-truck"></i>
+                    </div>
+                    <div class="ms-4 mt-2">
+                        <h4>Free Shipping</h4>
+                        <p>Worldwide</p>
+                    </div>
+                </div>
+
+
+                <div class="col-lg-3 col-md-6 col-sm-12 col-12" style="display: flex;">
+                    <div>
+                        <i class="fa-solid fa-phone"></i>
+                    </div>
+                    <div class="ms-4 mt-2">
+                        <h4>Helpline</h4>
+                        <p>+(000)123-4567</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 col-sm-12 col-12" style="display: flex;">
+                    <div>
+                        <i class="fa fa-solid fa-headphones"></i>
+                    </div>
+                    <div class="ms-4 mt-2">
+                        <h4>24x7 Support</h4>
+                        <p>Free For Customers</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 col-sm-12 col-12" style="display: flex;">
+                    <div>
+                        <i class="fa-solid fa-arrows"></i>
+                    </div>
+                    <div class="ms-4 mt-2">
+                        <h4>Returns</h4>
+                        <p>30 Days Free Exchanges</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- Section 12 -->
+    <section class="footer py-5">
+        <div class="footer-top pt-5 mt-5">
+            <div class="container">
+                <div class="row gy-3">
+
+                    <div class="col-lg-3 col-md-6 footer-contact">
+                        <img src="assets/logo.webp" class="img-fluid mt-3">
+                        <p class="mt-4">
+                            No: 58 A, East Madison<br>
+                            Street, Baltimore, MD,<br>
+                            USA 4508<br><br>
+                            <strong>Phone:</strong> 423-845-6570<br>
+                            <strong>Email:</strong> random@email.com<br>
+                        </p>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6 footer-links">
+                        <h4>Help</h4>
+                        <ul>
+                            <li><i class="bx bx-chevron-right"></i> <a href="#">Search</a></li>
+                            <li><i class="bx bx-chevron-right"></i> <a href="#">Help</a></li>
+                            <li><i class="bx bx-chevron-right"></i> <a href="#">Information</a></li>
+                            <li><i class="bx bx-chevron-right"></i> <a href="#">Shipping info</a></li>
+                            <li><i class="bx bx-chevron-right"></i> <a href="#">Privacy policy</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6 footer-links">
+                        <h4>Support</h4>
+                        <ul>
+                            <li><i class="bx bx-chevron-right"></i> <a href="#">Contact</a></li>
+                            <li><i class="bx bx-chevron-right"></i> <a href="#">About Us</a></li>
+                            <li><i class="bx bx-chevron-right"></i> <a href="#">Carrers</a></li>
+                            <li><i class="bx bx-chevron-right"></i> <a href="#">Refund $ Return</a></li>
+                            <li><i class="bx bx-chevron-right"></i> <a href="#">Deliveries</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6 footer-links">
+                        <h4>Information</h4>
+                        <ul>
+                            <li><i class="bx bx-chevron-right"></i> <a href="#">Search Terms</a></li>
+                            <li><i class="bx bx-chevron-right"></i> <a href="#">Advance Search</a></li>
+                            <li><i class="bx bx-chevron-right"></i> <a href="#">Help $ FAQs</a></li>
+                            <li><i class="bx bx-chevron-right"></i> <a href="#">Store Help</a></li>
+                            <li><i class="bx bx-chevron-right"></i> <a href="#">Orders $ Returns</a></li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+        <div class="container footer-bottom clearfix">
+            <div class="copyright mt-5">
+                &copy; Copyright <strong><span> Groca</span></strong>. All Rights Reserved
+            </div>
+            <div class="credits mt-5">
+                <!-- All the links in the footer should remain intact. -->
+                <!-- You can delete the links only if you purchased the pro version. -->
+                <!-- Licensing information: https://bootstrapmade.com/license/ -->
+                <!-- Purchase the pro version with working PHP/AJAX contact form: https://bootstrapmade.com/arsha-free-bootstrap-html-template-corporate/ -->
+                Designed by <a href="https://bootstrapmade.com/">Talha Ashraf</a>
+            </div>
+        </div>
+
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+        integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.min.js"
+        integrity="sha384-0pUGZvbkm6XF6gxjEnlmuGrJXVbNuzT9qBBavbLwCsOGabYfZo0T0to5eqruptLy"
+        crossorigin="anonymous"></script>
+    <script src="https://unpkg.com/boxicons@2.1.4/dist/boxicons.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+    <script>
+        AOS.init();
+    </script>
+
+    <script>
+        const slides = document.querySelectorAll('.slide');
+        let currentIndex = 0;
+
+        function showSlide(index) {
+            slides.forEach((slide, i) => {
+                slide.classList.toggle('active', i === index);
+            });
+        }
+
+        function nextSlide() {
+            currentIndex = (currentIndex + 1) % 3;
+            showSlide(currentIndex);
+        }
+
+        setInterval(nextSlide, 3000);
+    </script>
+
+</body>
+
+</html>
